@@ -4,16 +4,21 @@ const start = document.getElementById('btn-start');
 const stop = document.getElementById('btn-stop');
 const reset = document.getElementById('btn-reset');
 
+let stopwatch;
+let elapsedMs = 0;
+let startMs;
+
 start.addEventListener('click', function() {
     start.disabled = true;
     stop.disabled = false;
     reset.disabled = false;
 
-    let startMs = Date.now();
+    startMs = Date.now();
+    startMs -= elapsedMs;
     
     stopwatch = setInterval(function() {
         const nowMs = Date.now();
-        const elapsedMs = nowMs - startMs;
+        elapsedMs = nowMs - startMs;
         const ms = elapsedMs % 1000;
         const firstDigit = Math.floor(ms / 100);
         const s = Math.floor(elapsedMs / 1000) % 60;
