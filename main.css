@@ -1,0 +1,35 @@
+
+
+.stopwatch-container {
+    /* border: solid 1px black; */
+    margin: 5px;
+}
+
+#number-count {
+    margin-left: 20px;
+    font-size: 20px;
+}
+
+#number-count p {
+    margin: 0;
+}
+
+.buttons {
+    /* border: solid 1px green; */
+    padding: 30px 0;
+}
+
+#btn-start {
+    height: 35px;
+    font-weight: bold;
+}
+
+#btn-stop {
+    height: 35px;
+    font-weight: bold;
+}
+
+#btn-reset {
+    height: 35px;
+    font-weight: bold;
+}
